@@ -53,14 +53,13 @@ export const MOBILE_NAV: NavItem<Route>[] = [
   ...MAIN_NAV,
 ]
 
-export const X_HANDLE = SOCIAL.x.handle
+export const X_HANDLE = "https://x.com/preshy_x"
 export const GITHUB_USERNAME = SOCIAL.github.handle
 export const SOURCE_CODE_GITHUB_REPO = "Preshyx/my-portfolio"
 export const SOURCE_CODE_GITHUB_URL = "https://github.com/Preshyx/my-portfolio"
+export const LINKENDIN_HANDLE = "https://www.linkedin.com/in/precious-johnson-82a733236
 
 export const SPONSORSHIP_URL = "https://github.com/Preshyx"
-export const POLAR_SPONSORSHIP_URL =
-  "https://buy.polar.sh/polar_cl_AN6xxf2SlS88pMV08SFLCs0iOBw8Lj8jEJqgO4QjH6A"
 
 export const UTM_PARAMS = {
   utm_source: "preciousjohnson.is-a.dev",
