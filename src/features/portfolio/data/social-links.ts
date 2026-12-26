@@ -8,39 +8,22 @@ import type { SocialProfile } from "@/features/portfolio/types/social-links"
 export const SOCIAL = {
   x: {
     title: "𝕏",
-    handle: "@iamncdai",
-    href: "https://x.com/iamncdai",
-    sameAs: true,
+    handle: "",
+    href: "https://x.com",
+    sameAs: false,
   },
   github: {
     title: "GitHub",
-    handle: "ncdai",
-    href: "https://github.com/ncdai",
+    handle: "Preshyx",
+    href: "https://github.com/Preshyx",
     sameAs: true,
   },
   linkedin: {
     title: "LinkedIn",
-    handle: "ncdai",
-    href: "https://linkedin.com/in/ncdai",
+    handle: "precious-johnson-82a733236",
+    href: "https://linkedin.com/in/precious-johnson-82a733236",
     sameAs: true,
   },
-  // dailydotdev: {
-  //   title: "daily.dev",
-  //   handle: "@ncdai",
-  //   href: "https://app.daily.dev/ncdai",
-  //   sameAs: true,
-  // },
-  // discord: {
-  //   title: "Discord",
-  //   handle: "ncdai",
-  //   href: "https://discord.com/users/1186630645443739651",
-  // },
-  // youtube: {
-  //   title: "YouTube",
-  //   handle: "@ncdai",
-  //   href: "https://www.youtube.com/@ncdai",
-  //   sameAs: true,
-  // },
 } satisfies Record<string, SocialProfile>
 
 export type SocialName = keyof typeof SOCIAL
@@ -49,4 +32,6 @@ export type SocialLink = SocialProfile & { name: SocialName }
 
 export const SOCIAL_LINKS: SocialLink[] = (
   Object.entries(SOCIAL) as [SocialName, SocialProfile][]
-).map(([name, profile]) => ({ name, ...profile }))
+)
+  .filter(([name]) => name !== "x") // remove this line if you add an X account
+  .map(([name, profile]) => ({ name, ...profile }))

@@ -1,4 +1,4 @@
-import type { NextConfig } from "next"
+﻿import type { NextConfig } from "next"
 
 /**
  * Component slugs that used to also render under /blog/<slug> (a shared MDX
@@ -109,144 +109,16 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       {
-        source: "/:section(blog|components)/writing-effect-inspired-by-apple",
-        destination: "/:section/apple-hello-effect",
-        permanent: true,
+        source:
+          "/:path((?!_next|icons/|projects/|avatar\\.jpg|resume\\.pdf).+)",
+        destination: "/",
+        permanent: false,
       },
-      {
-        source: "/:section(blog|components)/work-experience",
-        destination: "/:section/work-experience-component",
-        permanent: true,
-      },
-      {
-        source: "/:section(blog|components)/theme-switcher-component",
-        destination: "/:section/theme-switcher",
-        permanent: true,
-      },
-      {
-        source: "/components/testimonial-2",
-        destination: "/components/pull-quote",
-        permanent: true,
-      },
-      {
-        source: "/components/testimonial-2.md",
-        destination: "/components/pull-quote.md",
-        permanent: true,
-      },
-      {
-        source: "/components/text-flip",
-        destination: "/components/text-swap",
-        permanent: true,
-      },
-      {
-        source: "/components/text-flip.md",
-        destination: "/components/text-swap.md",
-        permanent: true,
-      },
-      {
-        source: "/wall-of-love",
-        destination: "/testimonials",
-        permanent: true,
-      },
-      /**
-       * /llms-full.txt used to serve the whole site as one document. It is now
-       * covered by /llms.txt plus the per-section .md routes, so agents probing
-       * the conventional URL land on the index instead of a 404.
-       */
-      {
-        source: "/llms-full.txt",
-        destination: "/llms.txt",
-        permanent: true,
-      },
-      // Merged into one document, like the Recognition section on the home page.
-      {
-        source: "/:doc(awards|certifications|intellectual-property).md",
-        destination: "/recognition.md",
-        permanent: true,
-      },
-      {
-        source: "/blocks/content",
-        destination: "/blocks/marketing",
-        permanent: true,
-      },
-      {
-        source: "/blocks/content/blog-01",
-        destination: "/blocks/marketing/blog-01",
-        permanent: true,
-      },
-      {
-        source: "/blocks/content/blog-02",
-        destination: "/blocks/marketing/blog-02",
-        permanent: true,
-      },
-      {
-        source: "/blocks/content/experience-01",
-        destination: "/blocks/marketing/experience-01",
-        permanent: true,
-      },
-      {
-        source: "/blocks/content/team-01",
-        destination: "/blocks/marketing/team-01",
-        permanent: true,
-      },
-      {
-        source: "/:section(blog|components)/:slug.mdx",
-        destination: "/:section/:slug.md",
-        permanent: true,
-      },
-      ...legacyBlogComponentRedirects,
     ]
-  },
-  async rewrites() {
-    return {
-      // beforeFiles so these run before prerendered pages are served;
-      // afterFiles rewrites never fire for SSG pages on Vercel, which
-      // silently breaks Accept-based markdown negotiation in production
-      beforeFiles: [
-        {
-          source: "/:section(blog|components)/:slug.md",
-          destination: "/doc.md/:slug",
-        },
-        {
-          source: "/:section(blog|components)/:slug",
-          destination: "/doc.md/:slug",
-          has: [acceptsMarkdown],
-        },
-        {
-          source: "/index.md",
-          destination: "/llms.txt",
-        },
-        {
-          source: "/",
-          destination: "/llms.txt",
-          has: [acceptsMarkdown],
-        },
-      ],
-      afterFiles: [
-        {
-          source: "/rss",
-          destination: "/blog/rss",
-        },
-        {
-          source: "/registry/rss",
-          destination: "/components/rss",
-        },
-      ],
-      // Agents get a Markdown 404 instead of the HTML page, for unknown
-      // .md doc URLs and for any missing path requested as Markdown.
-      fallback: [
-        {
-          source: "/doc.md/:slug",
-          destination: "/not-found.md",
-        },
-        {
-          source: "/:path*",
-          destination: "/not-found.md",
-          has: [acceptsMarkdown],
-        },
-      ],
-    }
   },
 }
 
 export default nextConfig
+
+
+

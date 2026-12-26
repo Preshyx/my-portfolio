@@ -1,62 +1,46 @@
 import type { User } from "@/features/portfolio/types/user"
 
 export const USER: User = {
-  firstName: "Chánh Đại",
-  lastName: "Nguyễn",
-  displayName: "Chánh Đại",
-  username: "ncdai",
-  gender: "male",
-  pronouns: "he/him",
-  bio: "Creating with code. Small details matter.",
+  firstName: "Precious",
+  lastName: "Johnson",
+  displayName: "Precious Johnson",
+  username: "Preshyx",
+  gender: "male", // CHECK: change if needed
+  pronouns: "he/him", // CHECK: change if needed
+  bio: "Building and automating reliable software delivery.",
   taglines: [
-    "Creating with code. Small details matter.",
-    "Design Engineer.",
-    "Open source contributor.",
-    "I own a vintage iPhone.",
+    "DevOps Engineer.",
+    "Platform Engineer.",
+    "Site Reliability Engineer.",
+    "I build reliable systems.",
+    "Automation and reliability.",
   ],
-  address: "Ho Chi Minh City, Viet Nam",
-  phoneNumberB64: "Kzg0Nzc3ODg4MTQ4", // E.164 format, base64 encoded (https://t.io.vn/base64-string-converter)
-  emailB64: "ZGFpQGNoYW5oZGFpLmNvbQ==", // base64 encoded
-  website: "https://chanhdai.com",
-  jobTitle: "Design Engineer",
+  address: "Lagos, Nigeria",
+  phoneNumberB64: "KzIzNDgwMjIxMzgyNjc=",
+  emailB64: "cHJlY2lvdXNqMjUyQGdtYWlsLmNvbQ==",
+  website: "https://preciousjohnson.is-a.dev",
+  jobTitle: "DevOps / Platform / SRE Engineer",
   jobs: [
     {
-      title: "Design Engineer",
-      company: "shadcncraft",
-      website: "https://shadcncraft.com?atp=ncdai",
-      experienceId: "shadcncraft",
+      title: "DevOps / Platform / SRE Engineer",
+      company: "Independent Projects",
+      website: "https://github.com/Preshyx",
+      experienceId: "independent",
     },
-    // {
-    //   title: "Founder",
-    //   company: "Quaric",
-    //   website: "https://quaric.com",
-    //   experienceId: "quaric",
-    // },
   ],
-  about: `- I’m a Design Engineer with 5+ years of experience crafting polished, detail-driven interfaces.
-- I created [chanhdai.com](https://github.com/ncdai/chanhdai.com) (2.4K stars), [React Wheel Picker](https://react-wheel-picker.chanhdai.com) (2M+ downloads, ▲ Vercel OSS Program 2025), and [ZaDark](https://zadark.com) (80K+ downloads, 30K+ users).
+  about: `- DevOps, Platform and Site Reliability Engineer with 4+ years of hands-on engineering through independent projects (2022 – present).
+- AWS: compute, storage, networking, IAM and deployment.
+- Built BizOps Platform, a business operations backend using Python, FastAPI and PostgreSQL.
+- Building Levi / Project T4, a modular market intelligence and trading research platform.
+- Completed a DevOps and CI/CD internship at Skillme (2026).
 `,
-  avatar: "https://assets.chanhdai.com/images/chanhdai-avatar-ghibli.webp",
-  avatarOutline:
-    "https://assets.chanhdai.com/images/avatar-macbook-outline.webp?t=1793321200",
-  avatarMonochrome:
-    "https://assets.chanhdai.com/images/avatar-macbook-monochrome.webp?t=1793321200",
-  ogImage:
-    "https://assets.chanhdai.com/images/screenshot-og-image-dark.png?t=1778602757",
-  ogVideo: "https://assets.chanhdai.com/videos/og-video-dark.mp4?t=1794217231",
-  namePronunciationUrl: "https://assets.chanhdai.com/audio/chanhdai.mp3",
-  timeZone: "Asia/Ho_Chi_Minh",
-  keywords: [
-    "ncdai",
-    "nguyenchanhdai",
-    "nguyen chanh dai",
-    "chanhdai",
-    "chanh dai",
-    "iamncdai",
-    "quaric",
-    "zadark",
-    "nguyễn chánh đại",
-    "chánh đại",
-  ],
-  dateCreated: "2023-10-20", // YYYY-MM-DD
+  avatar: "/avatar.jpg",
+  avatarOutline: "/avatar.jpg",
+  avatarMonochrome: "/avatar.jpg",
+  ogImage: "/avatar.jpg",
+  ogVideo: "",
+  namePronunciationUrl: "",
+  timeZone: "Africa/Lagos",
+  keywords: ["Precious Johnson", "Preshyx", "DevOps Engineer", "Cloud Engineer"],
+  dateCreated: "2026-12-26",
 }
